@@ -1,0 +1,14 @@
+{
+  "id": "leonbubova/moonshine-de-poc-kaggle",
+  "title": "moonshine_de_poc_kaggle",
+  "code_file": "moonshine_de_poc_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": "true",
+  "enable_internet": true,
+  "keywords": ["german"],
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
